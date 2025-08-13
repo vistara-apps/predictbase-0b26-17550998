@@ -1,0 +1,71 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 240 80% 50%;
+    --accent: 190 80% 50%;
+    --bg: 240 10% 98%;
+    --surface: 240 10% 100%;
+    --text-primary: 240 10% 10%;
+    --text-secondary: 240 10% 30%;
+  }
+  
+  body {
+    @apply bg-bg text-textPrimary;
+  }
+}
+
+@layer components {
+  .display {
+    @apply text-2xl font-bold;
+  }
+  
+  .heading-1 {
+    @apply text-xl font-bold;
+  }
+  
+  .body-text {
+    @apply text-base font-normal;
+  }
+  
+  .caption {
+    @apply text-sm font-normal text-textSecondary;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-md transition-all duration-200 ease-in-out;
+  }
+  
+  .btn-accent {
+    @apply bg-accent hover:bg-accent/90 text-white px-4 py-2 rounded-md transition-all duration-200 ease-in-out;
+  }
+  
+  .card {
+    @apply bg-surface border border-textSecondary/10 rounded-lg p-4 shadow-card;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-textSecondary/20 rounded-md px-3 py-2 text-textPrimary placeholder:text-textSecondary focus:border-accent focus:outline-none;
+  }
+  
+  .betting-button-yes {
+    @apply bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 ease-in-out;
+  }
+  
+  .betting-button-no {
+    @apply bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 ease-in-out;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
